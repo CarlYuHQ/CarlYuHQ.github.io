@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "LLM 推理系统：从 KV Cache、调度到投机解码",
+    "url": "https://carlyuhq.github.io/Blogs/2026/12/06/LLM-%E6%8E%A8%E7%90%86%E7%B3%BB%E7%BB%9F-%E4%BB%8E-KV-Cache-%E5%88%B0%E6%8A%95%E6%9C%BA%E8%A7%A3%E7%A0%81/",
+    "source": "hexo",
+    "type": "blog",
+    "label": "更新了博客「LLM 推理系统：从 KV Cache、调度到投机解码」",
+    "excerpt": "自回归生成把一次请求切成 compute-bound 的 prefill 与 memory-bound 的 decode。本文从 KV cache 与 deco"
+  },
+  {
     "date": "2026-12-02",
     "title": "AI 通信栈：从「数据到达」到「可被消费」的六个问题",
     "url": "https://carlyuhq.github.io/Blogs/2026/12/02/AI-%E9%80%9A%E4%BF%A1%E6%A0%88-%E4%BB%8E%E6%95%B0%E6%8D%AE%E5%88%B0%E8%BE%BE-%E5%88%B0%E5%8F%AF%E8%A2%AB%E6%B6%88%E8%B4%B9/",
@@ -16,14 +25,5 @@
     "type": "blog",
     "label": "更新了博客「流水线编排：从 cp.async、TMA 到 Persistent GEMM 的延迟隐藏」",
     "excerpt": "高吞吐的 Tensor Core 前面站着一条延迟很长的 HBM。本文沿 GEMM 的物理搬运路径，从 copy→wait→compute 基线走到 SM80 "
-  },
-  {
-    "date": "2026-11-30",
-    "title": "Tensor Core 三代演进：从 mma.sync、wgmma 到 tcgen05 与 FP8 block scaling",
-    "url": "https://carlyuhq.github.io/Blogs/2026/11/30/Tensor-Core-%E4%BB%8E-mma-sync-%E5%88%B0-tcgen05/",
-    "source": "hexo",
-    "type": "blog",
-    "label": "更新了博客「Tensor Core 三代演进：从 mma.sync、wgmma 到 tcgen05 与 FP8 block scaling」",
-    "excerpt": "三代 Tensor Core 面对的是同一个问题：算力翻倍后如何把数据送到计算单元面前。本文沿 sm80 到 sm100 的路径，把 fragment、ldma"
   }
 ]

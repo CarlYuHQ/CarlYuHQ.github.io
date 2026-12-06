@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "LLM 推理系统：从 KV Cache、调度到投机解码",
+    "url": "https://carlyuhq.github.io/Blogs/2026/12/06/LLM-%E6%8E%A8%E7%90%86%E7%B3%BB%E7%BB%9F-%E4%BB%8E-KV-Cache-%E5%88%B0%E6%8A%95%E6%9C%BA%E8%A7%A3%E7%A0%81/",
+    "source": "hexo",
+    "type": "blog",
+    "label": "更新了博客「LLM 推理系统：从 KV Cache、调度到投机解码」",
+    "excerpt": "自回归生成把一次请求切成 compute-bound 的 prefill 与 memory-bound 的 decode。本文从 KV cache 与 deco"
+  },
+  {
     "date": "2026-12-02",
     "title": "AI 通信栈：从「数据到达」到「可被消费」的六个问题",
     "url": "https://carlyuhq.github.io/Blogs/2026/12/02/AI-%E9%80%9A%E4%BF%A1%E6%A0%88-%E4%BB%8E%E6%95%B0%E6%8D%AE%E5%88%B0%E8%BE%BE-%E5%88%B0%E5%8F%AF%E8%A2%AB%E6%B6%88%E8%B4%B9/",
@@ -61,14 +70,5 @@
     "type": "blog",
     "label": "更新了博客「Claude Code 多 Agent 平台与综合归位：从单兵作战到团队协作」",
     "excerpt": "本文是 Learn Claude Code 学习笔记的第四篇也是最终篇。前三篇讲了单 Agent 核心（循环&#x2F;工具&#x2F;权限&#x2F;Hook"
-  },
-  {
-    "date": "2026-07-25",
-    "title": "Claude Code 任务运行时：从临时计划到持久任务、后台执行与定时调度",
-    "url": "https://carlyuhq.github.io/Blogs/2026/07/25/LearnClaudeCode-%E4%BB%BB%E5%8A%A1%E8%BF%90%E8%A1%8C%E6%97%B6/",
-    "source": "hexo",
-    "type": "blog",
-    "label": "更新了博客「Claude Code 任务运行时：从临时计划到持久任务、后台执行与定时调度」",
-    "excerpt": "本文是 Learn Claude Code 学习笔记的第三篇。前两篇讲了单 Agent 的六个核心机制和五种耐久性加固。这一篇讲怎么把工作从「会话内的临时计划」"
   }
 ]
